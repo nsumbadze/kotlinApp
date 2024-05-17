@@ -1,0 +1,21 @@
+# Android Studio and Gradle
+.idea/
+*.iml
+.gradle/
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+.DS_Store
+
+# Firebase, signing keys and local secrets
+google-services.json
+*firebase-adminsdk*.json
+service-account*.json
+*.jks
+*.keystore
+key.properties
+keystore.properties
+.env
+.env.*
